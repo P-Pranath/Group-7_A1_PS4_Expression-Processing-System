@@ -1,0 +1,100 @@
+Valid Expression
+
+Invalid Expression
+
+Valid Expression
+
+Invalid Expression
+
+Valid Expression
+
+Invalid Expression
+
+Valid Expression
+
+Valid Expression
+
+Postfix Expression:
+AB+CD-*
+
+Postfix Expression:
+ABC*+
+
+Postfix Expression:
+ABC^^
+
+Postfix Expression:
+ABCD+EF*GH-
+
+Postfix Expression:
+AB+CD-*EF+/
+
+Postfix Expression:
+AB+C-D+
+
+Postfix Expression:
+AB*CD*+
+
+Prefix Expression:
+*+AB-CD
+
+Prefix Expression:
++A*BC
+
+Prefix Expression:
+^A^BC
+
+Prefix Expression:
+/*+AB-CD+EF
+
+Prefix Expression:
++*AB*CD
+
+Postfix Evaluation Result:
+17
+
+Postfix Evaluation Result:
+48
+
+Postfix Evaluation Result:
+8
+
+Error: Division by zero
+
+Error: Invalid postfix expression
+
+Postfix Evaluation Result:
+2
+
+Postfix Evaluation Result:
+12
+
+Postfix Evaluation Result:
+5
+
+Postfix Evaluation Result:
+10
+
+Simplified Expression:
+(A+(B*C)+(D))
+
+Simplified Expression:
+X
+
+Simplified Expression:
+(A+B)
+
+Simplified Expression:
+(A+B)*(C-D)
+
+Simplified Expression:
+(A*B)+(C*D)
+
+Simplified Expression:
+(A+B+C)
+
+Simplified Expression:
+A-(B+C)
+
+Simplified Expression:
+(A-B)*(C+D)

@@ -1,0 +1,37 @@
+validate::((A+B)*(C-D))
+validate::((A+B])
+validate::{[A+B]*(C-D)}
+validate::(A+B)-(C*D
+validate::((()))
+validate::([A+B)*C]
+validate::A+B
+validate::{A+(B*C)-[D/E]}
+infixToPostfix::(A+B)*(C-D)
+infixToPostfix::A+B*C
+infixToPostfix::A^B^C
+infixToPostfix::(AB+CD)*EF-GH
+infixToPostfix::{A+B}*[C-D]/(E+F)
+infixToPostfix::A+B-C+D
+infixToPostfix::A*B+C*D
+infixToPrefix::(A+B)*(C-D)
+infixToPrefix::A+B*C
+infixToPrefix::A^B^C
+infixToPrefix::{A+B}*[C-D]/(E+F)
+infixToPrefix::A*B+C*D
+evaluatePostfix::23*54*+9-
+evaluatePostfix::5 3 + 8 2 - *
+evaluatePostfix::2 3 ^
+evaluatePostfix::6 0 /
+evaluatePostfix::4 +
+evaluatePostfix::3 4 + 2 * 7 /
+evaluatePostfix::2 3 ^ 4 +
+evaluatePostfix::9 3 / 2 +
+evaluatePostfix::1 2 + 3 + 4 +
+simplify::((A+(B*C))+((D)))
+simplify::((((X))))
+simplify::(A+B)
+simplify::((A+B))*(C-D)
+simplify::((A*B))+((C*D))
+simplify::(A+(B+C))
+simplify::A-(B+C)
+simplify::((A-B))*((C+D))
